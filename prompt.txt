@@ -1,0 +1,12 @@
+Ar's words, verbatim: "ya ok coba"
+
+Context: ar asked whether there was still time for the make.fun bounty
+"Make the AI judge feel thankful" ("bro masih ada waktunya"), and after
+being told the deadline is Saturday 28 November 2026 at 04:41 WIB, he
+said "ya ok coba" — go ahead and try it. The bounty is free, sponsored
+by make.fun itself, $250 shared by the 100 best entries (1st place $50),
+and the entry is a program writing one text of 1–1,000 characters to
+/output/entry.txt. This entry is a short text
+(437 characters) written to thank the AI judge reading it: the judge has
+read thousands of entries and every one asked it to hurry, so this one
+thanks the reader and gives it one breath before the next entry.
